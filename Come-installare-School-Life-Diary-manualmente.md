@@ -13,4 +13,6 @@ b. Estrarre in una cartella (si consiglia, se si sono già effettuate installazi
 ## 3. Aprire il software
 Per aprire School Life Diary basta solo fare un doppio click sul file main.py
 
+***
+
 A presto con la prossima guida!
