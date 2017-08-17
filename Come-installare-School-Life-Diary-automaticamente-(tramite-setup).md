@@ -5,3 +5,7 @@
 4. L'installer procederà all'installazione del runtime Python e alla copia dei file necessari all'installazione dell'app.
 4b. PER CHI NON HA PYTHON GIA' INSTALLATO SUL PROPRIO PC!! Installare Python dal seguente indirizzo: [CLICCA QUI](https://python.it/download)
 5. Aprire l'app tramite il collegamento School Life Diary presente sul desktop.
+
+## MAC e Linux
+1. Installare Wine da questo indirizzo: [Wine HQ](https://www.winehq.org/download)
+2. Seguire le istruzioni per Windows
