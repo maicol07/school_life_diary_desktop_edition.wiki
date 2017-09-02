@@ -1,3 +1,4 @@
+# ITALIAN VERSION
 ## Windows
 RICORDIAMO CHE IL SETUP FUNZIONA SOLO SU SISTEMI A **64** BIT. PER LE VERSIONI A **32** BIT UTILIZZARE L'[INSTALLAZIONE MANUALE](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente)
 ### Nuovo installer .exe
@@ -22,3 +23,29 @@ L'applicazione è ora installata!
 ## MAC e Linux
 1. Installare Wine da questo indirizzo: [Wine HQ](https://www.winehq.org/download)
 2. Seguire le istruzioni per Windows
+
+# ENGLISH VERSION
+## Windows
+WE RECOGNIZE THAT THE SETUP OPERATES ONLY ON **64** BIT SYSTEMS. FOR **32** BIT VERSIONS USE [MANUAL INSTALLATION](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente#english-version)
+### New exe installer
+The new setup includes all the application libraries, so just follow the script for installing the software.
+1. Download the setup from the installation page.
+2. Choose the language (English) from the menu and press OK.
+3. Accept the license and conditions of use of the program and continue to use it
+4. Press Next if you do not want to change the installation location. The same for the folder in the start menu on the next screen.
+5. Check the check box if you want to create an icon on your desktop and then press forward.
+6. Verify that the summary of settings is correct and press Install. Otherwise press back and change settings
+7. The program will install itself.
+8. The app changelog will be shown (The english section is below the italian one). It is the list of all the news, changes and corrections made so far. It is advisable to read it to enjoy the latest app news. Press Next
+9. If you want to open the app after the installer is closed, leave "Start School Life Diary" checked. Click on Finish
+The application is now installed!
+### Old installer
+1. Download the School_Life_Diary-[version]-[architecture] setup. You can download it from the[Releases](https://github.com/maicol07/school_life_diary_pc/releases) page.
+2. Leave the installation path unchanged and click Next
+3. Allow administrators permissions for writing files to the installation folder.
+4. The installer will proceed to install the application.
+5. Open the app via the School Life Diary shortcut on your desktop.
+
+## MAC and Linux
+1.1. Install Wine from this address: [Wine HQ](https://www.winehq.org/download)
+2.2. Follow the instructions for Windows
