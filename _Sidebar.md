@@ -1,4 +1,6 @@
-English section
+**English section**
+
+[Home](https://github.com/maicol07/school_life_diary_pc/wiki#english-version)
 
 [How to install School Life Diary](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-automaticamente-(tramite-setup)#english-version)
 
