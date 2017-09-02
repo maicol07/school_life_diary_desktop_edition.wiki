@@ -1,4 +1,4 @@
-# ITALIAN VERSION
+# Italian Version
 ## Windows
 RICORDIAMO CHE IL SETUP FUNZIONA SOLO SU SISTEMI A **64** BIT. PER LE VERSIONI A **32** BIT UTILIZZARE L'[INSTALLAZIONE MANUALE](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente)
 ### Nuovo installer .exe
@@ -24,7 +24,7 @@ L'applicazione è ora installata!
 1. Installare Wine da questo indirizzo: [Wine HQ](https://www.winehq.org/download)
 2. Seguire le istruzioni per Windows
 
-# ENGLISH VERSION
+# English Version
 ## Windows
 WE RECOGNIZE THAT THE SETUP OPERATES ONLY ON **64** BIT SYSTEMS. FOR **32** BIT VERSIONS USE [MANUAL INSTALLATION](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente#english-version)
 ### New exe installer
