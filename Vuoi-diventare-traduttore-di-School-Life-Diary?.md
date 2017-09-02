@@ -11,7 +11,7 @@ Chiediamo agli utenti che desiderano diventare traduttori per la nuova versione 
 Verrai inserito nella lista dei traduttori all'interno di School Life Diary.
 _Più premi prossimamente..._
 ### Come richiedere l'account traduttore?
-Semplice, compila il modulo a questa pagina e ti daremo l'indirizzo e le istruzioni su come iniziare a tradurre School Life Diary nella tua lingua!
+Semplice, compila il modulo a [questa pagina](https://apps.maicol07.tk/diventa-traduttore-school-life-diary/) e ti daremo l'indirizzo e le istruzioni su come iniziare a tradurre School Life Diary nella tua lingua!
 # English Version
 ## Become a translator!
 We ask users who wish to become translators for the new version 0.2.1 and future versions of the app to come forward and read this page carefully!
@@ -25,4 +25,4 @@ We ask users who wish to become translators for the new version 0.2.1 and future
 You will be included in the list of translators in School Life Diary.
 _More rewards soon.... _
 ### How to request the translator account?
-Simple, fill out the form on this page and we will give you the address from where you will start translating School Life Diary into your language!
+Simple, fill out the form on [this page](https://apps.maicol07.tk/become-a-translator-school-life-diary/?lang=en) and we will give you the address from where you will start translating School Life Diary into your language!
