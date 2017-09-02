@@ -1,3 +1,7 @@
 English section
 
-Under costruction...
+[How to install School Life Diary](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-automaticamente-(tramite-setup)#english-version)
+
+[How to install School Life Diary manually](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente#english-version)
+
+[How to translate School Life Diary](https://github.com/maicol07/school_life_diary_pc/wiki/Vuoi-diventare-traduttore-di-School-Life-Diary%3F#english-version)
