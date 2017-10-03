@@ -7,4 +7,4 @@ Abbiamo bisogno di traduttori! Per saperne di più, clicca qui: [Come diventare 
 Welcome to the School Life Diary PC version wiki!
 You'll find articles for the use, the installation and help for developers and collaborators!
 ### School Life Diary needs translators!!
-We needs translators! Read more at [How to Translate School Life Diary](https://github.com/maicol07/school_life_diary_pc/wiki/Vuoi-diventare-traduttore-di-School-Life-Diary%3F#english-version)
+We need translators! Read more at [How to Translate School Life Diary](https://github.com/maicol07/school_life_diary_pc/wiki/Vuoi-diventare-traduttore-di-School-Life-Diary%3F#english-version)
