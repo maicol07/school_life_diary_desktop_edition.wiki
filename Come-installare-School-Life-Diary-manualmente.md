@@ -4,7 +4,7 @@ Utilizzare questa guida solo se si riscontrassero problemi con l'installer, si h
 ***
 ## Installazione manuale
 ### 1. Installazione di Python 3.x
-a. Collegarsi su questa pagina: [http://python.it/download/](http://python.it/download/) e scaricare una versione di Python uguale o superiore alla 3.6.
+a. Collegarsi su questa pagina: [http://python.it/download/](http://python.it/download/) e scaricare una versione di Python uguale o superiore alla 3.6 **(per Windows XP utilizzare la versione 3.4 o minori, in quanto non più supportato dalla 3.5 in poi)**.
 
 b. Installare il software.
 
@@ -26,7 +26,7 @@ Use this guide only if you encounter problems with the installer, have a 32-bit 
 ***
 ## Manual installation
 ### 1. Installation of Python 3. x and his libraries
-a. Go to this page: [https://www.python.org/downloads/](https://www.python.org/downloads/) and download a version of Python equal to or greater than 3.6.
+a. Go to this page: [https://www.python.org/downloads/](https://www.python.org/downloads/) and download a version of Python equal to or greater than 3.6 **(with Windows XP you must download version 3.4 or less because it isn't supported anymore by the 3.5 version and greater)**.
 
 b. Install the software.
 
