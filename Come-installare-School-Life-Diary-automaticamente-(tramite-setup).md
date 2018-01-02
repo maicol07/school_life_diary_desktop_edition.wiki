@@ -1,6 +1,9 @@
 # Italian Version
 ## Windows
-RICORDIAMO CHE IL SETUP FUNZIONA SOLO SU SISTEMI A **64** BIT. PER LE VERSIONI A **32** BIT UTILIZZARE L'[INSTALLAZIONE MANUALE](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente)
+### Requisiti Minimi
+**Sistema Operativo**: Windows Vista, 7, 8, 8.1 o 10. (per **Windows XP** utilizzare l'[INSTALLAZIONE MANUALE](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente))
+
+**Architettura**: x64 (per **32** bit utilizzare l'[INSTALLAZIONE MANUALE](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente))
 ### Nuovo installer .exe
 Il nuovo setup include tutte le librerie dell'applicazione , per cui basta seguire lo script per 
 1. Scaricare il setup dalla pagina di installazione.
@@ -26,7 +29,9 @@ L'applicazione è ora installata!
 
 # English Version
 ## Windows
-WE RECOGNIZE THAT THE SETUP OPERATES ONLY ON **64** BIT SYSTEMS. FOR **32** BIT VERSIONS USE [MANUAL INSTALLATION](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente#english-version)
+**Operating System**: Windows Vista, 7, 8, 8.1 or 10. (with **Windows XP** you must use the [MANUAL INSTALLATION](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente#english-version))
+
+**Architecture**: x64 (with **32** bit systems you must use the [MANUAL INSTALLATION](https://github.com/maicol07/school_life_diary_pc/wiki/Come-installare-School-Life-Diary-manualmente#english-version))
 ### New exe installer
 The new setup includes all the application libraries, so just follow the script for installing the software.
 1. Download the setup from the installation page.
